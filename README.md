@@ -505,9 +505,9 @@ Este projeto foi desenvolvido para fins educacionais e de portfólio.
 
 **Alexander**
 
-- GitHub: [@seu-usuario](https://github.com/seu-usuario)
-- LinkedIn: [Seu Nome](https://linkedin.com/in/seu-perfil)
-- Email: seu.email@example.com
+- GitHub: (https://github.com/alexanderbs3)
+- LinkedIn: [Seu Nome](https://linkedin.com/in/alexander)
+- Email: alexander.cbss@hotmail.com
 
 ---
 
